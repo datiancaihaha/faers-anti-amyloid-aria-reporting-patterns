@@ -1,0 +1,15 @@
+﻿Exposure definition,Endpoint,Fit status,Product-adjusted Firth report OR (profile 95% CI),Penalized-likelihood-ratio P,Precision,Interpretation
+Definite exposure (n=5),Regulatory serious,Estimated,4.66 (0.86–46.67),.076,Profile CI reported,Exploratory; definite exposure definition
+Definite exposure (n=5),Hard clinical outcome,Estimated,5.38 (1.03–32.94),.047,Profile CI reported,Exploratory; definite exposure definition
+Definite exposure (n=5),Hospitalization,Estimated,5.99 (1.14–36.65),.035,Profile CI reported,Exploratory; definite exposure definition
+Definite exposure (n=5),Life-threatening,Not estimated: zero exposed event/non-event,Not estimated,—,,Exploratory; definite exposure definition
+Definite exposure (n=5),Death,Not estimated: zero exposed event/non-event,Not estimated,—,,Exploratory; definite exposure definition
+Definite exposure (n=5),H-involving ARIA pattern,Estimated,2.53 (0.46–25.40),.297,Profile CI reported,Exploratory; definite exposure definition
+Definite exposure (n=5),Additional hemorrhagic/cerebrovascular PT co-report,Not estimated: zero exposed event/non-event,Not estimated,—,,Exploratory; definite exposure definition
+Definite + provisional sensitivity (n=12),Regulatory serious,Estimated,11.51 (2.73–106.44),<.001,Extreme imprecision,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Hard clinical outcome,Estimated,5.70 (1.86–18.57),.003,Profile CI reported,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Hospitalization,Estimated,6.34 (2.07–20.67),.002,Profile CI reported,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Life-threatening,Not estimated: zero exposed event/non-event,Not estimated,—,,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Death,Not estimated: zero exposed event/non-event,Not estimated,—,,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),H-involving ARIA pattern,Estimated,3.76 (1.08–19.63),.037,Profile CI reported,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Additional hemorrhagic/cerebrovascular PT co-report,Not estimated: zero exposed event/non-event,Not estimated,—,,Classification sensitivity; provisional exposures included

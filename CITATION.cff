@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the associated article and this repository release."
+title: "Time alignment of amyloid-related imaging abnormality reports with lecanemab and donanemab: data and code"
+type: software
+version: 1.0.0
+date-released: 2026-08-13
+url: "https://github.com/datiancaihaha/faers-anti-amyloid-aria-reporting-patterns"
+repository-code: "https://github.com/datiancaihaha/faers-anti-amyloid-aria-reporting-patterns"
+authors:
+  - given-names: Heli
+    family-names: Wen
+  - given-names: Zhuting
+    family-names: Cao
+  - given-names: Weiqian
+    family-names: Lin
+  - given-names: Feichi
+    family-names: Chen
+    orcid: "https://orcid.org/0009-0006-2253-6035"
+    email: "chenfeichi@wmu.edu.cn"

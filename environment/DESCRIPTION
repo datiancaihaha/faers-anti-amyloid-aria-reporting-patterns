@@ -1,0 +1,28 @@
+Package: FAERSARIATimeAlignment
+Type: Project
+Title: Time-Alignment Sensitivity of ARIA Reporting Patterns
+Version: 1.4.0
+Authors@R: c(
+    person("Heli", "Wen", email = "wenheli@wmu.edu.cn", role = "aut"),
+    person("Zhuting", "Cao", email = "2538775069@qq.com", role = "aut"),
+    person("Weiqian", "Lin", email = "wax135798@163.com", role = "aut"),
+    person("Feichi", "Chen", email = "chenfeichi@wmu.edu.cn", role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0006-2253-6035"))
+    )
+Description: Reproducible report-level analysis of ARIA coding and co-reporting patterns for lecanemab and donanemab in FAERS/AEMS, integrating a frozen dual-neurologist MedDRA 29.0 review and using JADER only for external contextualization. It does not estimate treated-population incidence or causal effects.
+License: All rights reserved
+Encoding: UTF-8
+Imports:
+    brglm2,
+    data.table,
+    digest,
+    ggalluvial,
+    ggplot2,
+    logistf,
+    marginaleffects,
+    nnet,
+    patchwork,
+    readr,
+    renv,
+    scales,
+    tidyselect

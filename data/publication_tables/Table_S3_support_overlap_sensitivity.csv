@@ -1,0 +1,17 @@
+﻿Analysis,Product,ARIA reporting pattern,Reported/effective n,"Report probability, %"
+Overlap weighted,Donanemab,ARIA-E only,45.12,32.53
+Overlap weighted,Donanemab,Unspecified ARIA,23.89,17.22
+Overlap weighted,Donanemab,ARIA-H only,32.39,23.36
+Overlap weighted,Donanemab,ARIA-E + ARIA-H,37.28,26.89
+Overlap weighted,Lecanemab,ARIA-E only,37.45,27.00
+Overlap weighted,Lecanemab,ARIA-H only,42.01,30.30
+Overlap weighted,Lecanemab,ARIA-E + ARIA-H,36.53,26.34
+Overlap weighted,Lecanemab,Unspecified ARIA,22.69,16.36
+Support restricted (PS 0.10–0.90),Donanemab,ARIA-H only,89.00,24.32
+Support restricted (PS 0.10–0.90),Donanemab,ARIA-E + ARIA-H,102.00,27.87
+Support restricted (PS 0.10–0.90),Donanemab,ARIA-E only,125.00,34.15
+Support restricted (PS 0.10–0.90),Donanemab,Unspecified ARIA,50.00,13.66
+Support restricted (PS 0.10–0.90),Lecanemab,ARIA-E only,83.00,29.96
+Support restricted (PS 0.10–0.90),Lecanemab,ARIA-H only,74.00,26.71
+Support restricted (PS 0.10–0.90),Lecanemab,ARIA-E + ARIA-H,76.00,27.44
+Support restricted (PS 0.10–0.90),Lecanemab,Unspecified ARIA,44.00,15.88

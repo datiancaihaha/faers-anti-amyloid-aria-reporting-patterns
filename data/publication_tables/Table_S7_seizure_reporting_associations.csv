@@ -1,0 +1,14 @@
+﻿Analysis,Population,"Donanemab, n/N (%)","Lecanemab, n/N (%)",Conditional exact OR (95% CI),Fisher two-sided P,Interpretation
+First approval Q0–Q7,Adjudicated unique reports,14/782 (1.79%),20/298 (6.71%),3.94 (1.86–8.56),<.001,Report-level association only
+Traditional/access Q0–Q7,Adjudicated unique reports,14/782 (1.79%),29/465 (6.24%),3.64 (1.84–7.55),<.001,Report-level association only
+Common calendar,Adjudicated unique reports,14/782 (1.79%),34/663 (5.13%),2.96 (1.53–6.03),<.001,Report-level association only
+Full available,Adjudicated unique reports,14/782 (1.79%),42/787 (5.34%),3.09 (1.64–6.18),<.001,Report-level association only
+Full available,Adjudicated unique reports,14/782 (1.79%),42/787 (5.34%),3.09 (1.64–6.18),<.001,Report-level association only
+US reports,Adjudicated unique reports,14/738 (1.90%),33/685 (4.82%),2.62 (1.35–5.34),.003,Report-level association only
+HCP reports,Adjudicated unique reports,4/86 (4.65%),27/457 (5.91%),1.29 (0.43–5.19),.803,Report-level association only
+Periodic reports,Adjudicated unique reports,3/605 (0.50%),25/677 (3.69%),7.69 (2.33–40.00),<.001,Report-level association only
+Expedited reports,Adjudicated unique reports,10/163 (6.13%),10/85 (11.76%),2.03 (0.72–5.71),.143,Report-level association only
+First approval Q0–Q7,Raw report-level sensitivity,14/782 (1.79%),21/299 (7.02%),4.14 (1.98–8.93),<.001,Report-level association only
+Traditional/access Q0–Q7,Raw report-level sensitivity,14/782 (1.79%),30/466 (6.44%),3.77 (1.91–7.78),<.001,Report-level association only
+Common calendar,Raw report-level sensitivity,14/782 (1.79%),34/663 (5.13%),2.96 (1.53–6.03),<.001,Report-level association only
+Full available,Raw report-level sensitivity,14/782 (1.79%),43/788 (5.46%),3.16 (1.68–6.32),<.001,Report-level association only

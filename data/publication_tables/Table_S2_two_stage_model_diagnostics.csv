@@ -1,0 +1,13 @@
+﻿Time design,Model component,"Reports, n","Minimum category/outcome, n",Effective df,Minimum n/df,Design rank/columns,Condition number,Convergence code,Maximum |beta|,Maximum SE,Stable
+First approval Q0–Q7,Four-category model,1081,198,16,12.38,16/16,9.61,0,2.32,1.12,Yes
+First approval Q0–Q7,Stage 1: E/H typed vs unspecified,1081,198,16,12.38,16/16,9.61,0,1.79,1.08,Yes
+First approval Q0–Q7,Stage 2: composition among typed reports,883,264,16,16.50,16/16,9.08,0,1.34,0.66,Yes
+Traditional/access Q0–Q7,Four-category model,1248,214,16,13.38,16/16,9.30,0,2.44,1.11,Yes
+Traditional/access Q0–Q7,Stage 1: E/H typed vs unspecified,1248,214,16,13.38,16/16,9.30,0,1.99,1.07,Yes
+Traditional/access Q0–Q7,Stage 2: composition among typed reports,1034,314,16,19.62,16/16,8.91,0,1.30,0.64,Yes
+Common calendar,Four-category model,1445,212,16,13.25,16/16,9.49,0,2.52,1.09,Yes
+Common calendar,Stage 1: E/H typed vs unspecified,1445,212,16,13.25,16/16,9.49,0,2.40,1.07,Yes
+Common calendar,Stage 2: composition among typed reports,1233,377,16,23.56,16/16,8.82,0,1.22,0.64,Yes
+Full available,Four-category model,1570,240,16,15.00,16/16,8.82,0,2.44,1.09,Yes
+Full available,Stage 1: E/H typed vs unspecified,1570,240,16,15.00,16/16,8.82,0,2.53,1.06,Yes
+Full available,Stage 2: composition among typed reports,1330,401,16,25.06,16/16,8.98,0,1.42,0.62,Yes

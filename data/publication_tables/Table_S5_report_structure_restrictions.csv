@@ -1,0 +1,15 @@
+﻿Report restriction,Analysis,Model stage or ARIA pattern,Product,"Reports, n",Product omnibus P
+US reports,Fully adjusted,Stage 1: E/H typed vs unspecified,—,1019,.484
+US reports,Fully adjusted,Stage 2: composition among typed reports,—,825,.155
+Periodic reports,Fully adjusted,Stage 1: E/H typed vs unspecified,—,864,.917
+Periodic reports,Fully adjusted,Stage 2: composition among typed reports,—,706,.237
+HCP reports,Prespecified compact model,Stage 1: E/H typed vs unspecified,—,242,.786
+HCP reports,Prespecified compact model,Stage 2: composition among typed reports,—,193,.707
+Expedited reports,Descriptive only,ARIA-H only,Donanemab,35,—
+Expedited reports,Descriptive only,ARIA-E only,Donanemab,46,—
+Expedited reports,Descriptive only,ARIA-E + ARIA-H,Donanemab,54,—
+Expedited reports,Descriptive only,Unspecified ARIA,Donanemab,28,—
+Expedited reports,Descriptive only,ARIA-H only,Lecanemab,8,—
+Expedited reports,Descriptive only,ARIA-E + ARIA-H,Lecanemab,6,—
+Expedited reports,Descriptive only,Unspecified ARIA,Lecanemab,2,—
+Expedited reports,Descriptive only,ARIA-E only,Lecanemab,5,—

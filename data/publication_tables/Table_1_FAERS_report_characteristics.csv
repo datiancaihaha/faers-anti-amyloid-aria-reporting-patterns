@@ -1,0 +1,27 @@
+Section,Characteristic,Donanemab,Lecanemab,Overall
+Study reports,"Total, n",782,788,"1,570"
+ARIA reporting pattern,ARIA-E only,265 (33.9),248 (31.5),513 (32.7)
+ARIA reporting pattern,ARIA-H only,184 (23.5),217 (27.5),401 (25.5)
+ARIA reporting pattern,ARIA-E + ARIA-H,183 (23.4),233 (29.6),416 (26.5)
+ARIA reporting pattern,Unspecified ARIA,150 (19.2),90 (11.4),240 (15.3)
+ARIA coding completeness,Typed as ARIA-E and/or ARIA-H,632 (80.8),698 (88.6),"1,330 (84.7)"
+ARIA coding completeness,Unspecified ARIA,150 (19.2),90 (11.4),240 (15.3)
+FAERS submission type,Periodic,605 (77.4),678 (86.0),"1,283 (81.7)"
+FAERS submission type,Expedited,163 (20.8),85 (10.8),248 (15.8)
+FAERS submission type,Direct,14 (1.8),25 (3.2),39 (2.5)
+"Age category, years",<65,30 (3.8),65 (8.2),95 (6.1)
+"Age category, years",65–74,135 (17.3),252 (32.0),387 (24.6)
+"Age category, years",75–84,191 (24.4),251 (31.9),442 (28.2)
+"Age category, years",≥85,19 (2.4),19 (2.4),38 (2.4)
+"Age category, years",Unknown,407 (52.0),201 (25.5),608 (38.7)
+Sex,Female,394 (50.4),447 (56.7),841 (53.6)
+Sex,Male,208 (26.6),233 (29.6),441 (28.1)
+Sex,Other/unknown,180 (23.0),108 (13.7),288 (18.3)
+Reporter qualification,Health-care professional,86 (11.0),458 (58.1),544 (34.6)
+Reporter qualification,Non-health-care professional,540 (69.1),161 (20.4),701 (44.6)
+Reporter qualification,Unknown,156 (19.9),169 (21.4),325 (20.7)
+Country,United States,738 (94.4),685 (86.9),"1,423 (90.6)"
+Country,Other country,44 (5.6),103 (13.1),147 (9.4)
+Other concomitant drugs,0,680 (87.0),593 (75.3),"1,273 (81.1)"
+Other concomitant drugs,1–4,55 (7.0),91 (11.5),146 (9.3)
+Other concomitant drugs,≥5,47 (6.0),104 (13.2),151 (9.6)

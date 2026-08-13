@@ -1,0 +1,666 @@
+﻿dataset,column,storage_class,role,description,allowed_values_or_range,missing_n
+faers_aria_reactions_meddra29_v1_4.csv,pt_norm,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,primaryid,integer64,IDENTIFIER,FAERS report primary identifier,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,caseid,integer,IDENTIFIER,FAERS case identifier,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,pt,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,quarter_release,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2023Q1 | 2024Q1 | 2025Q1 | 2026Q1 | 2025Q2 | 2025Q4 | 2023Q4 | 2024Q3 | 2026Q2 | 2024Q4 | 2025Q3 | 2024Q2 | 2023Q2 | 2023Q3,0
+faers_aria_reactions_meddra29_v1_4.csv,meddra_pt_code,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,meddra_version,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,29,0
+faers_aria_reactions_meddra29_v1_4.csv,meddra_pt_name_en,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,meddra_pt_name_cn,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,meddra_soc_name_en,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,meddra_soc_name_cn,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reactions_meddra29_v1_4.csv,meddra_mapping_basis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,MEDDRA29_PT_EXACT,0
+faers_aria_reactions_meddra29_v1_4.csv,adjudicated_include,character,COVARIATE_OR_PROVENANCE,Final dual-review inclusion decision,NO | YES_SUPPLEMENTAL | YES_PRIMARY,0
+faers_aria_reactions_meddra29_v1_4.csv,adjudicated_domain,character,COVARIATE_OR_PROVENANCE,Final dual-review domain,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,primaryid,integer64,IDENTIFIER,FAERS report primary identifier,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,caseid,integer,IDENTIFIER,FAERS case identifier,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,caseversion,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 2 | 3 | 4 | 5 | 6 | 12 | 7 | 8 | 9 | 20 | 10,0
+faers_aria_reporting_patterns_v1_4.csv,event_dt,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,721
+faers_aria_reporting_patterns_v1_4.csv,fda_dt,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,age,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,608
+faers_aria_reporting_patterns_v1_4.csv,age_cod,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,YR,608
+faers_aria_reporting_patterns_v1_4.csv,age_grp,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,E | A,496
+faers_aria_reporting_patterns_v1_4.csv,sex,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,F | M,288
+faers_aria_reporting_patterns_v1_4.csv,rept_cod,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PER | EXP | DIR,0
+faers_aria_reporting_patterns_v1_4.csv,occp_cod,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,CN | HP | PH | MD,325
+faers_aria_reporting_patterns_v1_4.csv,reporter_country,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,occr_country,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,US | ES | JP | CN | EU | GB | AU | TW | KR | CO | IL | HK | SG | CA,70
+faers_aria_reporting_patterns_v1_4.csv,quarter_release,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2024Q3 | 2024Q4 | 2025Q1 | 2025Q2 | 2025Q3 | 2026Q1 | 2025Q4 | 2026Q2 | 2023Q1 | 2023Q2 | 2023Q4 | 2023Q3 | 2024Q2 | 2024Q1,0
+faers_aria_reporting_patterns_v1_4.csv,caseversion_num,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 2 | 3 | 4 | 5 | 6 | 12 | 7 | 8 | 9 | 20 | 10,0
+faers_aria_reporting_patterns_v1_4.csv,primaryid_num,integer64,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_aria_reporting_patterns_v1_4.csv,target_role,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PS | SS,0
+faers_aria_reporting_patterns_v1_4.csv,target_name_raw,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,KISUNLA | DONANEMAB | DONANEMAB-AZBT | LECANEMAB | LEQEMBI | LECANEMAB-IRMB,0
+faers_aria_reporting_patterns_v1_4.csv,any_anticoagulant,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,any_antiplatelet,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,any_thrombolytic,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+faers_aria_reporting_patterns_v1_4.csv,n_concomitant_drugs,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,n_other_concomitant_drugs,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,any_antithrombotic,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,aria_any,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1,0
+faers_aria_reporting_patterns_v1_4.csv,aria_e,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 0,0
+faers_aria_reporting_patterns_v1_4.csv,aria_h,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,hemorrhage_extended_legacy_v11,integer,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,seizure_legacy_v11,integer,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,ischemic_event_legacy_v11,integer,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,infusion_reaction_legacy_v11,integer,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,any_serious_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,death_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,outcome_codes,character,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,910
+faers_aria_reporting_patterns_v1_4.csv,start_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,895
+faers_aria_reporting_patterns_v1_4.csv,age_years,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,608
+faers_aria_reporting_patterns_v1_4.csv,age_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,UNKNOWN | 65_74 | 75_84 | LT65 | GE85,0
+faers_aria_reporting_patterns_v1_4.csv,sex_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,OTHER_UNKNOWN | FEMALE | MALE,0
+faers_aria_reporting_patterns_v1_4.csv,reporter_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NON_HCP | HCP | UNKNOWN,0
+faers_aria_reporting_patterns_v1_4.csv,country_raw,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,country_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,US | NON_US,0
+faers_aria_reporting_patterns_v1_4.csv,concomitant_count_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | GE5 | 1_4,0
+faers_aria_reporting_patterns_v1_4.csv,other_concomitant_count_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | GE5 | 1_4,0
+faers_aria_reporting_patterns_v1_4.csv,quarter,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2024Q3 | 2024Q4 | 2025Q1 | 2025Q2 | 2025Q3 | 2026Q1 | 2025Q4 | 2026Q2 | 2023Q1 | 2023Q2 | 2023Q4 | 2023Q3 | 2024Q2 | 2024Q1,0
+faers_aria_reporting_patterns_v1_4.csv,quarter_index,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,7 | 8 | 9 | 10 | 11 | 13 | 12 | 14 | 1 | 2 | 4 | 3 | 6 | 5,0
+faers_aria_reporting_patterns_v1_4.csv,event_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,721
+faers_aria_reporting_patterns_v1_4.csv,tto_days,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,1034
+faers_aria_reporting_patterns_v1_4.csv,serious_aria_legacy_v11,integer,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,fatal_aria_legacy_v11,integer,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,severity3_legacy_v11,character,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,NONSERIOUS_ARIA | SERIOUS_ARIA,0
+faers_aria_reporting_patterns_v1_4.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | UNSPECIFIED | H_ONLY | E_PLUS_H,0
+faers_aria_reporting_patterns_v1_4.csv,report_submission_type,character,COVARIATE_OR_PROVENANCE,DEMO submission type; not a complete source field,PERIODIC | EXPEDITED | DIRECT,0
+faers_aria_reporting_patterns_v1_4.csv,receipt_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_reporting_patterns_v1_4.csv,coding_typed,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 0,0
+faers_aria_reporting_patterns_v1_4.csv,typed_phenotype3,character,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,E_ONLY | H_ONLY | E_PLUS_H,240
+faers_aria_reporting_patterns_v1_4.csv,regulatory_serious,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,legacy_six_serious,integer,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,hard_clinical_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,hospitalization_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,life_threatening_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,death_outcome_v14,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,neurologic_symptom_strict,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,seizure_status_coreport,integer,OUTCOME_OR_RESULT,Frozen-dictionary strict seizure/status PT co-report flag,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,status_epilepticus_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,symptom_proxy_strict,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,symptom_proxy_broad,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,broad_symptom_supportive_only,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,infusion_or_broad_symptom_supportive_only,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,additional_hemorrhagic_or_cerebrovascular_pt_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,ischemic_event_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,infusion_reaction_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,infusion_reaction_broad_proxy,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,mixed_hemorrhagic_infarction_broad_cerebrovascular,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+faers_aria_reporting_patterns_v1_4.csv,broad_cerebrovascular_supportive_not_acute_ischemia,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,broad_cerebrovascular_unspecified_supportive,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,aria_h_related_supportive_not_additional,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,edema_mass_effect_supportive,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,rpsr_codes,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register, | HP | CSM,0
+faers_aria_reporting_patterns_v1_4.csv,anticoagulant_adjudication_class,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NO_ALGORITHMIC_ANTICOAGULANT_COREPORT | YES_PROVISIONAL_PRIMARY_EXPOSURE | NO_PRIMARY_EXPOSURE | YES_PRIMARY_EXPOSURE,0
+faers_aria_reporting_patterns_v1_4.csv,anticoagulant_temporal_class,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NOT_APPLICABLE | TEMPORAL_ORDER_UNKNOWN | EVENT_DATE_MISSING_OR_TEMPORAL_NOT_EVALUABLE | NOT_EVALUABLE_FOR_PRIMARY_EXPOSURE | AT_LEAST_ONE_ANTICOAGULANT_START_ON_OR_BEFORE_EVENT,0
+faers_aria_reporting_patterns_v1_4.csv,anticoagulant_authenticity,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NOT_APPLICABLE | MODERATE | LOW | HIGH,0
+faers_aria_reporting_patterns_v1_4.csv,anticoagulant_definite_primary_exposure,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,anticoagulant_definite_or_provisional_exposure,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,anticoagulant_adjudication_excluded,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,seizure_duplicate_exclusion,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,seizure_duplicate_sensitive_include,integer,COVARIATE_OR_PROVENANCE,Final duplicate-adjudication inclusion flag,1 | 0,0
+faers_aria_reporting_patterns_v1_4.csv,seizure_status_coreport_deduplicated,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_aria_reporting_patterns_v1_4.csv,status_epilepticus_coreport_deduplicated,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_overlap_weighted_bootstrap_replicates.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_overlap_weighted_bootstrap_replicates.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,UNSPECIFIED | E_ONLY | E_PLUS_H | H_ONLY,0
+faers_overlap_weighted_bootstrap_replicates.csv,weighted_n,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_overlap_weighted_bootstrap_replicates.csv,probability,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_overlap_weighted_bootstrap_replicates.csv,replicate,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_product_propensity_scores.csv,primaryid,integer,IDENTIFIER,FAERS report primary identifier,See dataset,0
+faers_product_propensity_scores.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_product_propensity_scores.csv,propensity_score,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_product_propensity_scores.csv,overlap_weight,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_product_propensity_scores.csv,common_support_01_09,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_two_stage_bootstrap_replicates.csv,endpoint,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,E_ONLY_AMONG_TYPED | E_PLUS_H_AMONG_TYPED | H_ONLY_AMONG_TYPED | TYPED_VS_UNSPECIFIED,0
+faers_two_stage_bootstrap_replicates.csv,DONANEMAB,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_bootstrap_replicates.csv,LECANEMAB,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_bootstrap_replicates.csv,design_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | TRADITIONAL_ACCESS | COMMON_CALENDAR | FULL_AVAILABLE,0
+faers_two_stage_bootstrap_replicates.csv,replicate,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_bootstrap_replicates.csv,probability_difference_lecanemab_minus_donanemab,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reactions_meddra29_v1_4.csv,pt_norm,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reactions_meddra29_v1_4.csv,jader_id,character,IDENTIFIER,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reactions_meddra29_v1_4.csv,jader_revision,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,6 | 3 | 1 | 2 | 4 | 11 | 8 | 12 | 18 | 9 | 7 | 5 | 10 | 16,0
+jader_aria_reactions_meddra29_v1_4.csv,pt,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reactions_meddra29_v1_4.csv,event_outcome,character,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,不明 | 軽快 | 回復 | 未回復 | 後遺症あり,0
+jader_aria_reactions_meddra29_v1_4.csv,event_dt,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,9
+jader_aria_reactions_meddra29_v1_4.csv,key,character,IDENTIFIER,JADER report-revision key,See dataset,0
+jader_aria_reactions_meddra29_v1_4.csv,meddra_pt_code,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reactions_meddra29_v1_4.csv,meddra_version,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,29,0
+jader_aria_reactions_meddra29_v1_4.csv,meddra_pt_name_en,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reactions_meddra29_v1_4.csv,meddra_pt_name_cn,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reactions_meddra29_v1_4.csv,meddra_soc_name_en,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"Nervous system disorders | Hepatobiliary disorders | Injury, poisoning and procedural complications | Infections and infestations | Psychiatric disorders | Metabolism and nutrition disorders",0
+jader_aria_reactions_meddra29_v1_4.csv,meddra_soc_name_cn,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,各类神经系统疾病 | 肝胆系统疾病 | 各类损伤、中毒及操作并发症 | 感染及侵染类疾病 | 精神病类 | 代谢及营养类疾病,0
+jader_aria_reactions_meddra29_v1_4.csv,meddra_mapping_basis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,JADER_TO_MEDDRA29_PT_EXACT | JADER_TO_MEDDRA29_LLT_EXACT,0
+jader_aria_reactions_meddra29_v1_4.csv,adjudicated_include,character,COVARIATE_OR_PROVENANCE,Final dual-review inclusion decision,YES_PRIMARY | NO | YES_SUPPLEMENTAL,0
+jader_aria_reactions_meddra29_v1_4.csv,adjudicated_domain,character,COVARIATE_OR_PROVENANCE,Final dual-review domain,See dataset,0
+jader_aria_reporting_patterns_v1_4.csv,key,character,IDENTIFIER,JADER report-revision key,See dataset,0
+jader_aria_reporting_patterns_v1_4.csv,jader_id,character,IDENTIFIER,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reporting_patterns_v1_4.csv,jader_revision,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,16 | 8 | 1 | 7 | 4 | 5 | 2 | 3 | 6 | 11 | 12 | 9 | 18 | 10,0
+jader_aria_reporting_patterns_v1_4.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+jader_aria_reporting_patterns_v1_4.csv,target_role,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,被疑薬,0
+jader_aria_reporting_patterns_v1_4.csv,sex_raw,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,女性 | 男性,2
+jader_aria_reporting_patterns_v1_4.csv,age_raw,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,70歳代 | 不明 | 60歳代 | 80歳代 | 高齢者 | 50歳代 | 90歳代 | 40歳代,0
+jader_aria_reporting_patterns_v1_4.csv,quarter_raw,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2024・第四 | 2025・第一 | 2025・第二 | 2025・第三 | 2025・第四 | 2024・第一 | 2024・第二 | 2024・第三,0
+jader_aria_reporting_patterns_v1_4.csv,status_raw,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,調査完了,0
+jader_aria_reporting_patterns_v1_4.csv,report_type_raw,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,試験 | 自発報告,0
+jader_aria_reporting_patterns_v1_4.csv,reporter_raw,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,医師;消費者等 | 医師;医療関係者;消費者等 | 医師;薬剤師;消費者等 | 医師 | 医療関係者;消費者等 | 医師;薬剤師;医療関係者;消費者等 | 薬剤師 | 医師;薬剤師;医療関係者 | 医師;医療関係者 | 医師;薬剤師,0
+jader_aria_reporting_patterns_v1_4.csv,revision_num,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,16 | 8 | 1 | 7 | 4 | 5 | 2 | 3 | 6 | 11 | 12 | 9 | 18 | 10,0
+jader_aria_reporting_patterns_v1_4.csv,any_anticoagulant,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,any_antiplatelet,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,any_thrombolytic,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+jader_aria_reporting_patterns_v1_4.csv,any_antithrombotic,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,aria_any,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1,0
+jader_aria_reporting_patterns_v1_4.csv,aria_e,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 0,0
+jader_aria_reporting_patterns_v1_4.csv,aria_h,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,fatal_event,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+jader_aria_reporting_patterns_v1_4.csv,event_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,14
+jader_aria_reporting_patterns_v1_4.csv,start_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,31
+jader_aria_reporting_patterns_v1_4.csv,tto_days,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,41
+jader_aria_reporting_patterns_v1_4.csv,sex_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FEMALE | OTHER_UNKNOWN | MALE,0
+jader_aria_reporting_patterns_v1_4.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | H_ONLY | E_PLUS_H | UNSPECIFIED,0
+jader_aria_reporting_patterns_v1_4.csv,coding_typed,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 0,0
+jader_aria_reporting_patterns_v1_4.csv,report_source_context,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,STUDY_RELATED | SPONTANEOUS,0
+jader_aria_reporting_patterns_v1_4.csv,neurologic_symptom_strict,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,seizure_status_coreport,integer,OUTCOME_OR_RESULT,Frozen-dictionary strict seizure/status PT co-report flag,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,status_epilepticus_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,symptom_proxy_strict,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,symptom_proxy_broad,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,broad_symptom_supportive_only,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,infusion_or_broad_symptom_supportive_only,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+jader_aria_reporting_patterns_v1_4.csv,additional_hemorrhagic_or_cerebrovascular_pt_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,ischemic_event_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,infusion_reaction_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+jader_aria_reporting_patterns_v1_4.csv,mixed_hemorrhagic_infarction_broad_cerebrovascular,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+jader_aria_reporting_patterns_v1_4.csv,broad_cerebrovascular_supportive_not_acute_ischemia,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+jader_aria_reporting_patterns_v1_4.csv,broad_cerebrovascular_unspecified_supportive,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+faers_anticoagulant_case_adjudication_v1_4.csv,primaryid,integer,IDENTIFIER,FAERS report primary identifier,218990771 | 233653861 | 246799073 | 247021363 | 247997187 | 251963501 | 253810921 | 257571982 | 261794652 | 262662724 | 262879532 | 263287892 | 266130782 | 266657901,0
+faers_anticoagulant_case_adjudication_v1_4.csv,caseid,integer,IDENTIFIER,FAERS case identifier,21899077 | 23365386 | 24679907 | 24702136 | 24799718 | 25196350 | 25381092 | 25757198 | 26179465 | 26266272 | 26287953 | 26328789 | 26613078 | 26665790,0
+faers_anticoagulant_case_adjudication_v1_4.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,LECANEMAB | DONANEMAB,0
+faers_anticoagulant_case_adjudication_v1_4.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | E_PLUS_H | H_ONLY | UNSPECIFIED,0
+faers_anticoagulant_case_adjudication_v1_4.csv,quarter,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2023Q1 | 2024Q1 | 2025Q2 | 2024Q4 | 2025Q4 | 2026Q1 | 2026Q2,0
+faers_anticoagulant_case_adjudication_v1_4.csv,event_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2022-07-26 | 2023-10-17 | 2025-01-03 | 2024-11-18 | 2024-12-25 | 2025-05-23 | 2025-09-22 | 2025-10-27 | 2026-01-04 | 2025-01-01 | 2025-12-16,3
+faers_anticoagulant_case_adjudication_v1_4.csv,anticoagulant_rows,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2 | 1,0
+faers_anticoagulant_case_adjudication_v1_4.csv,raw_drug_names,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,DABIGATRAN | XARELTO | ELIQUIS | XARELTO | EDOXABAN TOSYLATE | WARFARIN | HEPARIN | COUMADIN,0
+faers_anticoagulant_case_adjudication_v1_4.csv,raw_active_ingredients,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,DABIGATRAN | RIVAROXABAN | APIXABAN | RIVAROXABAN | EDOXABAN TOSYLATE | WARFARIN | HEPARIN SODIUM | WARFARIN SODIUM,0
+faers_anticoagulant_case_adjudication_v1_4.csv,raw_roles,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,C | SS | I,0
+faers_anticoagulant_case_adjudication_v1_4.csv,raw_routes,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Unknown | Oral | Intravenous drip,6
+faers_anticoagulant_case_adjudication_v1_4.csv,algorithmic_classes,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,THERAPEUTIC_ORAL_CANDIDATE | THERAPEUTIC_INJECTABLE_CANDIDATE,0
+faers_anticoagulant_case_adjudication_v1_4.csv,temporal_relations,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,START_ON_OR_BEFORE_EVENT | TEMPORAL_ORDER_UNKNOWN | TEMPORAL_ORDER_UNKNOWN,0
+faers_anticoagulant_case_adjudication_v1_4.csv,lit_refs,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"",14
+faers_anticoagulant_case_adjudication_v1_4.csv,review_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_CASE_LEVEL_ANTICOAGULANT_ADJUDICATION_COMPLETED,0
+faers_anticoagulant_case_adjudication_v1_4.csv,case_level_exposure_class_adjudicated,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PRIOR_ORAL_ANTICOAGULANT_NOT_CURRENT_AT_EVENT | THERAPEUTIC_ORAL_ANTICOAGULANT | THERAPEUTIC_ORAL_ANTICOAGULANT | INJECTABLE_HEPARIN_EXPOSURE_UNCERTAIN | THERAPEUTIC_INJECTABLE_ANTICOAGULANT,0
+faers_anticoagulant_case_adjudication_v1_4.csv,case_level_temporal_class_adjudicated,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,AT_LEAST_ONE_ANTICOAGULANT_START_ON_OR_BEFORE_EVENT | TEMPORAL_ORDER_UNKNOWN | EVENT_DATE_MISSING_OR_TEMPORAL_NOT_EVALUABLE | NOT_EVALUABLE_FOR_PRIMARY_EXPOSURE,0
+faers_anticoagulant_case_adjudication_v1_4.csv,case_level_authenticity,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,HIGH | MODERATE | LOW,0
+faers_anticoagulant_case_adjudication_v1_4.csv,case_level_include_primary_exposure,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,YES_PRIMARY_EXPOSURE | YES_PROVISIONAL_PRIMARY_EXPOSURE | NO_PRIMARY_EXPOSURE,0
+faers_anticoagulant_case_adjudication_v1_4.csv,case_level_adjudication_reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_anticoagulant_case_adjudication_v1_4.csv,freeze_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN,0
+faers_anticoagulant_case_adjudication_v1_4.csv,final_freeze_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2026-08-13,0
+faers_anticoagulant_case_adjudication_v1_4.csv,final_signoff_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_DUAL_NEUROLOGIST_REVIEW_AND_MEDDRA29_MAPPING_COMPLETED,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,primaryid,integer,IDENTIFIER,FAERS report primary identifier,218990771 | 233653861 | 246799073 | 247021363 | 247997187 | 251963501 | 253810921 | 257571982 | 261794652 | 262662724 | 262879532 | 263287892 | 266130782 | 266657901,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,caseid,integer,IDENTIFIER,FAERS case identifier,21899077 | 23365386 | 24679907 | 24702136 | 24799718 | 25196350 | 25381092 | 25757198 | 26179465 | 26266272 | 26287953 | 26328789 | 26613078 | 26665790,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,quarter,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2023Q1 | 2024Q1 | 2025Q2 | 2024Q4 | 2025Q4 | 2026Q1 | 2026Q2,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,drug_seq,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,10 | 9 | 8 | 5 | 3 | 2 | 4,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,role_cod,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,C | SS | I,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,drugname,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,XARELTO | DABIGATRAN | ELIQUIS | EDOXABAN TOSYLATE | WARFARIN | HEPARIN | COUMADIN,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,prod_ai,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,RIVAROXABAN | DABIGATRAN | APIXABAN | EDOXABAN TOSYLATE | WARFARIN | HEPARIN SODIUM | WARFARIN SODIUM,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,route,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Unknown | Oral | Intravenous drip,7
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,dose_vbm,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"UNK, unknown | Dose and frequency unknown | 7.5 mg, daily | 0.5 dosage form, unknown (2.5 mg total) | dose and frequency unknown | UNK UNK, unknown",8
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,cum_dose_chr,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"",15
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,cum_dose_unit,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"",15
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,dose_amt,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,110 | 30 | 7.5,12
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,dose_unit,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,MG,12
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,dose_form,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Unknown | Tablet,9
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,dose_freq,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,QD,13
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,drug_text,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,XARELTO RIVAROXABAN | DABIGATRAN DABIGATRAN | ELIQUIS APIXABAN | EDOXABAN TOSYLATE EDOXABAN TOSYLATE | WARFARIN WARFARIN | HEPARIN HEPARIN SODIUM | COUMADIN WARFARIN SODIUM,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,start_dt,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2018 | 20220520,13
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,end_dt,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,202205,14
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,dur,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,4,14
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,dur_cod,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,YR,14
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,indication,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Product used for unknown indication | Embolism | Anticoagulant therapy | Atrial fibrillation,4
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,event_dt,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,20220726 | 20231017 | 20250103 | 20241118 | 20241225 | 20250523 | 20250922 | 20251027 | 20260104 | 20250101 | 20251216,3
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,fda_dt,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,20230123 | 20240103 | 20250415 | 20241223 | 20251226 | 20250530 | 20251126 | 20260102 | 20260610 | 20260302 | 20260206 | 20260415 | 20260423,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,lit_ref,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"",15
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,mfr_num,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,1
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,LECANEMAB | DONANEMAB,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | E_PLUS_H | H_ONLY | UNSPECIFIED,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,event_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2022-07-26 | 2023-10-17 | 2025-01-03 | 2024-11-18 | 2024-12-25 | 2025-05-23 | 2025-09-22 | 2025-10-27 | 2026-01-04 | 2025-01-01 | 2025-12-16,3
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,receipt_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2023-01-23 | 2024-01-03 | 2025-04-15 | 2024-12-23 | 2025-12-26 | 2025-05-30 | 2025-11-26 | 2026-01-02 | 2026-06-10 | 2026-03-02 | 2026-02-06 | 2026-04-15 | 2026-04-23,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,drug_start_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2022-05-20,14
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,drug_end_date,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"",15
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,algorithmic_suggested_class,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,THERAPEUTIC_ORAL_CANDIDATE | THERAPEUTIC_INJECTABLE_CANDIDATE,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,temporal_relation_algorithmic,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TEMPORAL_ORDER_UNKNOWN | START_ON_OR_BEFORE_EVENT,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,human_exposure_class,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PRIOR_ORAL_ANTICOAGULANT_NOT_CURRENT_AT_EVENT | THERAPEUTIC_ORAL_ANTICOAGULANT | INJECTABLE_HEPARIN_EXPOSURE_UNCERTAIN | THERAPEUTIC_INJECTABLE_ANTICOAGULANT,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,human_temporal_class,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ENDED_BEFORE_EVENT_OR_PARTIAL_DATE | START_CONFIRMED_ON_OR_BEFORE_EVENT | TEMPORAL_ORDER_UNKNOWN | EVENT_DATE_MISSING_TEMPORAL_NOT_EVALUABLE,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,human_authenticity,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,MODERATE | HIGH | LOW,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,human_include_primary_exposure,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NO_SECONDARY_HISTORICAL_EXPOSURE | YES_PRIMARY_EXPOSURE | YES_PROVISIONAL_PRIMARY_EXPOSURE | NO_PRIMARY_EXPOSURE_UNCERTAIN_HEPARIN,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,reviewer_reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,review_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_RAW_ANTICOAGULANT_EXPOSURE_ADJUDICATION_COMPLETED,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,freeze_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,final_freeze_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2026-08-13,0
+faers_anticoagulant_raw_exposure_adjudication_v1_4.csv,final_signoff_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_DUAL_NEUROLOGIST_REVIEW_AND_MEDDRA29_MAPPING_COMPLETED,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,primaryid,integer64,IDENTIFIER,FAERS report primary identifier,See dataset,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,caseid,integer,IDENTIFIER,FAERS case identifier,See dataset,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,LECANEMAB | DONANEMAB,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,UNSPECIFIED | E_PLUS_H | E_ONLY | H_ONLY,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,quarter,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2023Q4 | 2024Q1 | 2025Q2 | 2024Q2 | 2024Q3 | 2026Q1 | 2024Q4 | 2025Q1 | 2026Q2 | 2025Q4 | 2025Q3,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,event_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,19
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,receipt_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,age_years,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,8
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,sex_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FEMALE | MALE | OTHER_UNKNOWN,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,report_submission_type,character,COVARIATE_OR_PROVENANCE,DEMO submission type; not a complete source field,EXPEDITED | PERIODIC | DIRECT,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,reporter_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,HCP | NON_HCP | UNKNOWN,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,country_category,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NON_US | US,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,rpsr_codes,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,CSM | HP,50
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,regulatory_serious,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,hard_clinical_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,1 | 0,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,hospitalization_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,1 | 0,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,life_threatening_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,death_outcome_legacy_v13,integer,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,0 | 1,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,status_epilepticus_coreport,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 1,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,seizure_pts,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,EPILEPSY | GENERALISED TONIC-CLONIC SEIZURE | SEIZURE | STATUS EPILEPTICUS | SEIZURE | STATUS EPILEPTICUS | PARTIAL SEIZURES | GENERALISED TONIC-CLONIC SEIZURE | STATUS EPILEPTICUS,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,all_pts,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,duplicate_fingerprint,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,potential_duplicate_cluster,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,POTENTIAL_DUP_1,55
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,automatic_exclusion,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,causal_interpretation_permitted,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NO,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,duplicate_adjudication,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,KEEP_INDEX_CASE | EXCLUDE_AS_DUPLICATE_OF_228294044 | KEEP_NO_DUPLICATE_SIGNAL,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,duplicate_adjudication_reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,seizure_review_class,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,SEIZURE_OR_EPILEPSY_NON_STATUS | STATUS_EPILEPTICUS,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,review_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_SEIZURE_STATUS_PT_AND_DUPLICATE_AUDIT_COMPLETED,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,freeze_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,final_freeze_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2026-08-13,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,final_signoff_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_DUAL_NEUROLOGIST_REVIEW_AND_MEDDRA29_MAPPING_COMPLETED,0
+faers_seizure_status_case_duplicate_adjudication_v1_4.csv,pre_adjudication_duplicate_flag_legacy_v13,character,LEGACY_DO_NOT_USE,"Historical algorithmic flag, normalized; not an active adjudication field",FLAGGED_FOR_REVIEW | NO_ALGORITHMIC_MATCH,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,primaryid,integer64,IDENTIFIER,FAERS report primary identifier,See dataset,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,pt_norm,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,EPILEPSY | GENERALISED TONIC-CLONIC SEIZURE | SEIZURE | STATUS EPILEPTICUS | PARTIAL SEIZURES,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,LECANEMAB | DONANEMAB,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,UNSPECIFIED | E_PLUS_H | E_ONLY | H_ONLY,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,meddra_version,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,29,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,meddra_pt_code,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,10015037 | 10018100 | 10039906 | 10041962 | 10061334,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,meddra_pt_name_en,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Epilepsy | Generalised tonic-clonic seizure | Seizure | Status epilepticus | Partial seizures,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,meddra_pt_name_cn,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,癫痫 | 全身强直阵挛性癫痫发作 | 痫性发作 | 癫痫持续状态 | 部分性癫痫发作,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,meddra_soc_name_en,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Nervous system disorders,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,meddra_mapping_basis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,MEDDRA29_PT_EXACT,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,pt_review_include,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,YES_PRIMARY,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,pt_review_domain,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,seizure_status_coreport_strict,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,pt_review_reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Seizure/epilepsy/status epilepticus PT retained in strict seizure co-reporting domain.,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,review_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_SEIZURE_STATUS_PT_MAPPING_COMPLETED,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,freeze_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,final_freeze_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2026-08-13,0
+faers_seizure_status_pt_meddra29_mapping_v1_4.csv,final_signoff_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_DUAL_NEUROLOGIST_REVIEW_AND_MEDDRA29_MAPPING_COMPLETED,0
+manual_review_signoff_completion_record_v1_4.csv,review_module,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Endpoint PT dictionary and domain review | Authorized MedDRA 29.0 PT mapping | 14 anticoagulant case-level adjudication | 57 seizure/status case duplicate adjudications | 59 seizure/status PT mapping rows,0
+manual_review_signoff_completion_record_v1_4.csv,item_count,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,358 | 14 | 57 | 59,0
+manual_review_signoff_completion_record_v1_4.csv,mapped_count,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,358 | 59,2
+manual_review_signoff_completion_record_v1_4.csv,freeze_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN,0
+manual_review_signoff_completion_record_v1_4.csv,final_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_DUAL_NEUROLOGIST_REVIEW_AND_MEDDRA29_MAPPING_COMPLETED,0
+manual_review_signoff_completion_record_v1_4.csv,signoff_date_recorded_in_this_output,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2026-08-13,0
+manual_review_signoff_completion_record_v1_4.csv,signature_record_location,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ON_FILE_IN_PROJECT_MASTER_RECORD,0
+manual_review_signoff_completion_record_v1_4.csv,comments,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Signed-off status confirmed externally; signer identifiers/signature images are not reproduced in this generated output package.,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,term_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,database,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FAERS | JADER,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,analysis_scope,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,STRICT_ARIA_CASES,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,language,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,English | Japanese,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,pt_verbatim,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,pt_normalized,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,meddra_pt_code,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,meddra_version,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,29,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,donanemab_case_n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,lecanemab_case_n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,algorithmic_reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,review_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_DUAL_NEUROLOGIST_PT_REVIEW_COMPLETED,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,reviewer1_include,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NO | YES_SUPPLEMENTAL | YES_PRIMARY,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,reviewer1_domain,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,reviewer1_confidence,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,HIGH | MODERATE,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,reviewer1_reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,reviewer2_include,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,NO | YES_SUPPLEMENTAL | YES_PRIMARY,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,reviewer2_domain,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,reviewer2_confidence,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,HIGH | MODERATE,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,reviewer2_reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,binary_agreement,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,YES,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,adjudicated_include,character,COVARIATE_OR_PROVENANCE,Final dual-review inclusion decision,NO | YES_SUPPLEMENTAL | YES_PRIMARY,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,adjudicated_domain,character,COVARIATE_OR_PROVENANCE,Final dual-review domain,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,adjudication_reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,review_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2026-08-13,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,freeze_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,meddra_pt_name_en,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,meddra_pt_name_cn,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,meddra_soc_name_en,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,meddra_soc_name_cn,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,meddra_mapping_basis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,MEDDRA29_PT_EXACT | JADER_TO_MEDDRA29_PT_EXACT | JADER_TO_MEDDRA29_LLT_EXACT,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,llt_code_mapped,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,llt_name_en_mapped,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,final_freeze_date,IDate,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2026-08-13,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,final_signoff_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_DUAL_NEUROLOGIST_REVIEW_AND_MEDDRA29_MAPPING_COMPLETED,0
+endpoint_dictionary_meddra29_canonical_v1_4.csv,algorithmic_candidate_domain_legacy_v13,character,LEGACY_DO_NOT_USE,Historical field retained only for audit; prohibited in formal v1.4 analyses,See dataset,0
+clinical_dictionary_frozen_summary.csv,database,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FAERS | JADER,0
+clinical_dictionary_frozen_summary.csv,adjudicated_include,character,COVARIATE_OR_PROVENANCE,Final dual-review inclusion decision,NO | YES_SUPPLEMENTAL | YES_PRIMARY | NO_DUPLICATE_SECONDARY,0
+clinical_dictionary_frozen_summary.csv,adjudicated_domain,character,COVARIATE_OR_PROVENANCE,Final dual-review domain,See dataset,0
+clinical_dictionary_frozen_summary.csv,meddra_version,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,29,0
+clinical_dictionary_frozen_summary.csv,freeze_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN,0
+clinical_dictionary_frozen_summary.csv,final_signoff_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN_DUAL_NEUROLOGIST_REVIEW_AND_MEDDRA29_MAPPING_COMPLETED,0
+clinical_dictionary_frozen_summary.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,230 | 13 | 34 | 3 | 7 | 4 | 10 | 8 | 5 | 2 | 6 | 1,0
+clinical_dictionary_review_agreement.csv,metric,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+clinical_dictionary_review_agreement.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,350,0
+clinical_dictionary_review_agreement.csv,raw_agreement,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1,0
+clinical_dictionary_review_agreement.csv,cohen_kappa,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1,0
+clinical_dictionary_review_gate.csv,gate,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TWO_NEUROLOGIST_INDEPENDENT_REVIEW | MEDDRA_29_MAPPING | CANONICAL_DATABASE_PT_UNIQUENESS,0
+clinical_dictionary_review_gate.csv,status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PASS,0
+clinical_dictionary_review_gate.csv,observed,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,350/350 canonical rows agreed on inclusion and domain | 358/358 decision rows mapped | 350 unique database-PT rows,0
+dual_database_flow_counts.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+dual_database_flow_counts.csv,aria_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Strict ARIA | Other reports,0
+dual_database_flow_counts.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,782 | 1987 | 2769 | 788 | 197 | 51 | 265 | 41,0
+dual_database_flow_counts.csv,database,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FAERS/AEMS | JADER,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exposure_definition,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,DEFINITE_PRIMARY_EXPOSURE | DEFINITE_PLUS_PROVISIONAL_SENSITIVITY,0
+faers_anticoagulant_adjudicated_exact_tables.csv,endpoint,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,regulatory_serious | hard_clinical_outcome | hospitalization_outcome | life_threatening_outcome | death_outcome_v14 | h_involving | additional_hemorrhagic_or_cerebrovascular_pt_coreport,0
+faers_anticoagulant_adjudicated_exact_tables.csv,control_nonevent,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,855 | 1195 | 1217 | 1438 | 1435 | 712 | 1393,0
+faers_anticoagulant_adjudicated_exact_tables.csv,control_event,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,604 | 264 | 242 | 21 | 24 | 747 | 66,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exposed_nonevent,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 2 | 5 | 12,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exposed_event,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,4 | 3 | 0 | 11 | 7 | 10,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exposed_total,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,5 | 12,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exposed_percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,80 | 60 | 0 | 91.6666666666667 | 58.3333333333333 | 83.3333333333333,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exposed_wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,37.5534629762526 | 23.0724281276013 | 2.77555756156289e-15 | 64.6120088858883 | 31.951131254955 | 0 | 55.1969137747027,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exposed_wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,96.377589136757 | 88.2379225767352 | 43.4482464783175 | 98.5134905595083 | 80.6739686341243 | 24.2494006655241 | 95.3034857816146,0
+faers_anticoagulant_adjudicated_exact_tables.csv,conditional_exact_odds_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,5.65653854326222 | 6.77544005409594 | 7.52696392236059 | 0 | 3.80935592182594 | 15.5492670276766 | 6.32553893421492 | 7.02616994451991 | 4.76138300318841,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exact_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.557951094909145 | 0.772336468585602 | 0.857565131214723 | 0 | 0.375822123480938 | 2.24912051994722 | 1.71328238490461 | 1.90188600460321 | 1.00964408805928,0
+faers_anticoagulant_adjudicated_exact_tables.csv,exact_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,278.774914439282 | 81.3284780357429 | 90.6869666847963 | 78.7456646749316 | 68.3256944596506 | 187.849966007135 | 23.4381912085708 | 668.902787061769 | 25.479924274537 | 28.3406952218825 | 26.510444273885 | 22.9359656552014 | 44.8432955121917 | 7.78188193954276,0
+faers_anticoagulant_adjudicated_exact_tables.csv,fisher_two_sided_p_value,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.166943821622276 | 0.044987095159284 | 0.0356253912110676 | 1 | 0.374988896927166 | 0.000482189528407258 | 0.00227843248795488 | 0.00135032521760919 | 0.0387690528004174,0
+faers_anticoagulant_adjudicated_exact_tables.csv,interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FINALIZED_EXPLORATORY_DEFINITION | PROVISIONAL_EXPOSURE_INCLUDED_SENSITIVITY_ONLY,0
+faers_anticoagulant_adjudicated_minimal_firth.csv,exposure_definition,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,DEFINITE_PRIMARY_EXPOSURE | DEFINITE_PLUS_PROVISIONAL_SENSITIVITY,0
+faers_anticoagulant_adjudicated_minimal_firth.csv,endpoint,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,regulatory_serious | hard_clinical_outcome | hospitalization_outcome | life_threatening_outcome | death_outcome_v14 | h_involving | additional_hemorrhagic_or_cerebrovascular_pt_coreport,0
+faers_anticoagulant_adjudicated_minimal_firth.csv,model,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PRODUCT_ADJUSTED_FIRTH,0
+faers_anticoagulant_adjudicated_minimal_firth.csv,fit_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,OK | NOT_ESTIMATED_ZERO_EXPOSED_EVENT_OR_NONEVENT,0
+faers_anticoagulant_adjudicated_minimal_firth.csv,profile_penalized_report_odds_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,4.66081606889829 | 5.38169526593424 | 5.98607267594779 | 2.52931700225828 | 11.5090982181868 | 5.70087668652257 | 6.34089777300776 | 3.76446058389052,6
+faers_anticoagulant_adjudicated_minimal_firth.csv,profile_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.856987327300452 | 1.02637261795152 | 1.1412301249454 | 0.463013556285021 | 2.73077054260116 | 1.86263412181738 | 2.07056283648095 | 1.08013338386359,6
+faers_anticoagulant_adjudicated_minimal_firth.csv,profile_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,46.6733441252576 | 32.9384854134891 | 36.6467233991208 | 25.3980977186812 | 106.443190382063 | 18.5716163486519 | 20.6674946028028 | 19.6303334644439,6
+faers_anticoagulant_adjudicated_minimal_firth.csv,p_value_penalized_likelihood_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.0759086249207958 | 0.046692393054079 | 0.0351362459366076 | 0.297481110993746 | 0.000289752587031344 | 0.002689764945358 | 0.00151886877156515 | 0.0365108674290285,6
+faers_anticoagulant_adjudicated_minimal_firth.csv,precision_flag,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PROFILE_CI_REPORTED | EXTREME_IMPRECISION,6
+faers_anticoagulant_adjudicated_minimal_firth.csv,interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FINALIZED_EXPLORATORY_DEFINITION | PROVISIONAL_EXPOSURE_INCLUDED_SENSITIVITY_ONLY,0
+faers_anticoagulant_adjudication_summary.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,LECANEMAB | DONANEMAB,0
+faers_anticoagulant_adjudication_summary.csv,case_level_include_primary_exposure,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,YES_PRIMARY_EXPOSURE | YES_PROVISIONAL_PRIMARY_EXPOSURE | NO_PRIMARY_EXPOSURE,0
+faers_anticoagulant_adjudication_summary.csv,case_level_temporal_class_adjudicated,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,AT_LEAST_ONE_ANTICOAGULANT_START_ON_OR_BEFORE_EVENT | TEMPORAL_ORDER_UNKNOWN | EVENT_DATE_MISSING_OR_TEMPORAL_NOT_EVALUABLE | NOT_EVALUABLE_FOR_PRIMARY_EXPOSURE,0
+faers_anticoagulant_adjudication_summary.csv,case_level_authenticity,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,HIGH | MODERATE | LOW,0
+faers_anticoagulant_adjudication_summary.csv,freeze_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FROZEN,0
+faers_anticoagulant_adjudication_summary.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 4 | 3 | 2,0
+faers_anticoagulant_model_gate.csv,exposure_definition,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,DEFINITE_PRIMARY_EXPOSURE | DEFINITE_PLUS_PROVISIONAL_SENSITIVITY,0
+faers_anticoagulant_model_gate.csv,exposed_reports,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,5 | 12,0
+faers_anticoagulant_model_gate.csv,control_reports,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1459,0
+faers_anticoagulant_model_gate.csv,effect_model_scope,character,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,NO_STRATIFIED_OR_INTERACTION_MODELS,0
+faers_anticoagulant_model_gate.csv,causal_interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PROHIBITED,0
+faers_anticoagulant_product_distribution.csv,exposure_definition,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,DEFINITE_PRIMARY_EXPOSURE | DEFINITE_PLUS_PROVISIONAL_SENSITIVITY,0
+faers_anticoagulant_product_distribution.csv,donanemab_exposed,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 4,0
+faers_anticoagulant_product_distribution.csv,donanemab_total,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,782,0
+faers_anticoagulant_product_distribution.csv,lecanemab_exposed,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,4 | 8,0
+faers_anticoagulant_product_distribution.csv,lecanemab_total,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,788,0
+faers_anticoagulant_product_distribution.csv,fisher_two_sided_p_value,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.208300822294781 | 0.255983297816194,0
+faers_anticoagulant_product_distribution.csv,interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FINALIZED_EXPLORATORY_DEFINITION | PROVISIONAL_EXPOSURE_INCLUDED_SENSITIVITY_ONLY,0
+faers_aria_coreport_domain_counts_v1_4.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_aria_coreport_domain_counts_v1_4.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | UNSPECIFIED | H_ONLY | E_PLUS_H,0
+faers_aria_coreport_domain_counts_v1_4.csv,domain,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_coreport_domain_counts_v1_4.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_aria_coreport_domain_counts_v1_4.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,265 | 150 | 184 | 183 | 248 | 217 | 233 | 90,0
+faers_aria_coreport_domain_counts_v1_4.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_common_support_and_overlap_sensitivity.csv,analysis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,OVERLAP_WEIGHTED | COMMON_SUPPORT_0.1_0.9,0
+faers_common_support_and_overlap_sensitivity.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_common_support_and_overlap_sensitivity.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | UNSPECIFIED | H_ONLY | E_PLUS_H,0
+faers_common_support_and_overlap_sensitivity.csv,n,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_common_support_and_overlap_sensitivity.csv,probability,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_common_support_two_stage_probabilities.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_common_support_two_stage_probabilities.csv,endpoint,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TYPED_VS_UNSPECIFIED | E_ONLY_AMONG_TYPED | H_ONLY_AMONG_TYPED | E_PLUS_H_AMONG_TYPED,0
+faers_common_support_two_stage_probabilities.csv,probability,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.83744422984063 | 0.85559083689191 | 0.412960193564422 | 0.259121156169455 | 0.327918650266122 | 0.330865767404336 | 0.354858290379314 | 0.31427594221635,0
+faers_common_support_two_stage_probabilities.csv,analysis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,COMMON_SUPPORT_0.1_0.9,0
+faers_covariate_balance_smd.csv,covariate,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_covariate_balance_smd.csv,smd_unweighted,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,-0.407286405938797 | 0.232479868745165 | 0.348638268994254 | 0.334856386307363 | -0.109979203865637 | 0.20152417311602 | -0.496232936472535 | 0.0335488494638963 | -0.16726615397186 | -0.504837059807407 | -0.551184311007313 | 0.0168022619786726 | 0.096390191799448 | 0.269974101492051,0
+faers_covariate_balance_smd.csv,smd_common_support,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,-0.18073259974308 | 0.187249464888961 | 0.138945630288 | 0.173928930159615 | -0.0257418423833979 | 0.0739929961144601 | -0.124309651424302 | -0.0137364720913472 | -0.0113331780367876 | -0.619995366177263 | -0.045157202869721 | -0.0388844516952604 | -0.0211144519045408 | 0.148542758322591,0
+faers_covariate_balance_smd.csv,smd_overlap_weighted,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_lecanemab_fda_era_descriptive_counts.csv,fda_era,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PRE_THROUGH_2025Q2 | POST_2025Q4_TO_2026Q2 | TRANSITION_2025Q3,0
+faers_lecanemab_fda_era_descriptive_counts.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | H_ONLY | E_PLUS_H | UNSPECIFIED,0
+faers_lecanemab_fda_era_descriptive_counts.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,139 | 131 | 140 | 64 | 83 | 65 | 89 | 20 | 9 | 21 | 17 | 10,0
+faers_lecanemab_fda_era_descriptive_counts.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,474 | 254 | 60,0
+faers_lecanemab_fda_era_descriptive_counts.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,29.3248945147679 | 27.6371308016878 | 29.535864978903 | 13.5021097046414 | 32.6771653543307 | 25.5905511811024 | 35.0393700787402 | 33.3333333333333 | 15 | 35 | 6.69291338582677 | 16.6666666666667,0
+faers_lecanemab_fda_era_descriptive_counts.csv,wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,25.4058674037471 | 23.8031942334706 | 25.6066795472499 | 10.7173589936725 | 27.2044409516605 | 20.6155160592927 | 29.4346195111493 | 22.7292615235227 | 8.09744058016774 | 24.1677744060176 | 4.22037376761384 | 9.31317697919145,0
+faers_lecanemab_fda_era_descriptive_counts.csv,wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,33.5763438753401 | 31.8306261296237 | 33.7940805963364 | 16.8736874479814 | 38.6660593152511 | 31.2929161349918 | 41.089903446638 | 45.9431335478803 | 26.1145890697785 | 47.6373811582451 | 10.4558768996652 | 28.0316131636145,0
+faers_lecanemab_fda_era_model_gate.csv,model,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ADJUSTED_MULTINOMIAL_FDA_ERA,0
+faers_lecanemab_fda_era_model_gate.csv,status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,DOWNGRADED_NOT_ESTIMATED,0
+faers_lecanemab_fda_era_model_gate.csv,reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"Prespecified stability thresholds were not met; finalized v1.4 retains descriptive counts, Wilson intervals, and binary supporting information only.",0
+faers_lecanemab_fda_era_supporting_descriptives.csv,fda_era,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PRE_THROUGH_2025Q2 | POST_2025Q4_TO_2026Q2 | TRANSITION_2025Q3,0
+faers_lecanemab_fda_era_supporting_descriptives.csv,report_submission_type,character,COVARIATE_OR_PROVENANCE,DEMO submission type; not a complete source field,PERIODIC | EXPEDITED | DIRECT,0
+faers_lecanemab_fda_era_supporting_descriptives.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,411 | 40 | 214 | 23 | 39 | 53 | 6 | 1,0
+faers_lecanemab_fda_era_supporting_descriptives.csv,typed,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,356 | 37 | 198 | 17 | 38 | 44 | 6 | 1,0
+faers_lecanemab_fda_era_supporting_descriptives.csv,symptom_strict,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,32 | 20 | 14 | 8 | 13 | 4 | 1 | 0,0
+faers_lecanemab_fda_era_supporting_descriptives.csv,symptom_broad,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,58 | 24 | 22 | 11 | 7 | 1 | 0,0
+faers_lecanemab_fda_era_supporting_descriptives.csv,seizure_unique,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,15 | 7 | 9 | 2 | 1 | 0,0
+faers_lecanemab_fda_era_supporting_descriptives.csv,tto_complete,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,184 | 30 | 123 | 13 | 22 | 25 | 4 | 1,0
+faers_lecanemab_fda_era_supporting_descriptives.csv,tto_le30,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,36 | 6 | 27 | 3 | 9 | 1 | 0,0
+faers_overlap_weighted_probabilities_bootstrap.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_overlap_weighted_probabilities_bootstrap.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | H_ONLY | E_PLUS_H | UNSPECIFIED,0
+faers_overlap_weighted_probabilities_bootstrap.csv,probability,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.325333324210073 | 0.233566720079636 | 0.268850445096917 | 0.172249510613374 | 0.270017568199283 | 0.302959055452453 | 0.263438336284771 | 0.163585040063492,0
+faers_overlap_weighted_probabilities_bootstrap.csv,conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.277337153546902 | 0.189148241116904 | 0.21978839940119 | 0.133074552108359 | 0.215381712600315 | 0.245322112558726 | 0.20932458812061 | 0.119001791156933,0
+faers_overlap_weighted_probabilities_bootstrap.csv,conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.377040255072545 | 0.280009762757592 | 0.318656294370568 | 0.211402177108178 | 0.325592793453058 | 0.364367576915364 | 0.317707247439801 | 0.214532047966793,0
+faers_overlap_weighted_probabilities_bootstrap.csv,successful_replicates,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1000,0
+faers_product_propensity_diagnostics.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_product_propensity_diagnostics.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,782 | 299,0
+faers_product_propensity_diagnostics.csv,ps_min,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.00140368231237318 | 0.0555878032667304,0
+faers_product_propensity_diagnostics.csv,ps_q1,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.045664346346806 | 0.33417335252054,0
+faers_product_propensity_diagnostics.csv,ps_median,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.0943934779783698 | 0.5621236806249,0
+faers_product_propensity_diagnostics.csv,ps_q3,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.240020037866786 | 0.728734200923053,0
+faers_product_propensity_diagnostics.csv,ps_max,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.961286102782345 | 0.985758389228939,0
+faers_product_propensity_diagnostics.csv,common_support_n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,366 | 277,0
+faers_product_propensity_diagnostics.csv,common_support_percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,46.8030690537084 | 92.6421404682274,0
+faers_product_propensity_diagnostics.csv,weight_sum,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,138.679322724252 | 138.679322724245,0
+faers_product_propensity_diagnostics.csv,effective_sample_size,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,334.371088926559 | 235.265337103151,0
+faers_product_propensity_diagnostics.csv,auc,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.877937113481426,0
+faers_restricted_domain_diagnostics.csv,model,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,US_ONLY_STAGE1 | US_ONLY_STAGE2 | PER_ONLY_STAGE1 | PER_ONLY_STAGE2 | HCP_ONLY_STAGE1 | HCP_ONLY_STAGE2,0
+faers_restricted_domain_diagnostics.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1019 | 825 | 864 | 706 | 242 | 193,0
+faers_restricted_domain_diagnostics.csv,minimum_outcome_n,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,194 | 158 | 49,3
+faers_restricted_domain_diagnostics.csv,effective_df,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,15 | 14 | 3,3
+faers_restricted_domain_diagnostics.csv,minimum_outcome_per_df,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,12.9333333333333 | 11.2857142857143 | 16.3333333333333,3
+faers_restricted_domain_diagnostics.csv,design_rank,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,15 | 14 | 3,0
+faers_restricted_domain_diagnostics.csv,design_columns,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,15 | 14 | 3,0
+faers_restricted_domain_diagnostics.csv,condition_number,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,9.88335178975079 | 9.40472554730457 | 9.97016061471267 | 9.24522089331439 | 4.33628638001879 | 4.67771108123695,0
+faers_restricted_domain_diagnostics.csv,converged,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TRUE,3
+faers_restricted_domain_diagnostics.csv,max_abs_beta,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1.73283921067217 | 1.33060215587517 | 1.97139844389078 | 1.19207195842868 | 1.29418648313358 | 0.760885823979878,0
+faers_restricted_domain_diagnostics.csv,max_standard_error,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1.08592297632959 | 0.665279565819107 | 1.07800488779914 | 1.13206251035523 | 0.353506022404577 | 0.413406832967528,0
+faers_restricted_domain_diagnostics.csv,stable,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TRUE,0
+faers_restricted_domain_diagnostics.csv,minimum_category_n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,243 | 193 | 48,3
+faers_restricted_domain_diagnostics.csv,effective_df_per_logit,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,15 | 14 | 3,3
+faers_restricted_domain_diagnostics.csv,minimum_category_per_df,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,16.2 | 13.7857142857143 | 16,3
+faers_restricted_domain_diagnostics.csv,convergence_code,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,3
+faers_restricted_domain_sensitivity.csv,domain,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,US_ONLY | PER_ONLY | HCP_ONLY | EXP_ONLY,0
+faers_restricted_domain_sensitivity.csv,analysis_mode,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FULL_ADJUSTED | COMPACT_PREDEFINED | DESCRIPTIVE_ONLY,0
+faers_restricted_domain_sensitivity.csv,stage,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,STAGE1_CODING_COMPLETENESS | STAGE2_TYPED_COMPOSITION | DESCRIPTIVE,0
+faers_restricted_domain_sensitivity.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1019 | 825 | 864 | 706 | 242 | 193 | 35 | 46 | 54 | 28 | 8 | 6 | 2 | 5,0
+faers_restricted_domain_sensitivity.csv,p_value,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.48448295591732 | 0.154737183326586 | 0.917379680175682 | 0.237467219072656 | 0.786382355875321 | 0.706696790226256,8
+faers_restricted_domain_sensitivity.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,6
+faers_restricted_domain_sensitivity.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,H_ONLY | E_ONLY | E_PLUS_H | UNSPECIFIED,6
+faers_seizure_minimal_firth_models.csv,analysis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TIME_ACCELERATED_APPROVAL | TIME_TRADITIONAL_ACCESS | TIME_COMMON_CALENDAR | TIME_FULL_AVAILABLE | FULL | US_ONLY | HCP_ONLY | PER_ONLY | EXP_ONLY,0
+faers_seizure_minimal_firth_models.csv,analysis_population,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ADJUDICATED_UNIQUE_REPORTS,0
+faers_seizure_minimal_firth_models.csv,outcome,character,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,seizure_status_coreport,0
+faers_seizure_minimal_firth_models.csv,model,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PRODUCT_ONLY_FIRTH | PRODUCT_PLUS_DESIGN_TIME_FIRTH,0
+faers_seizure_minimal_firth_models.csv,fit_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,OK,0
+faers_seizure_minimal_firth_models.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,34 | 43 | 48 | 56 | 47 | 31 | 28 | 20,0
+faers_seizure_minimal_firth_models.csv,slopes,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 2,0
+faers_seizure_minimal_firth_models.csv,profile_penalized_report_odds_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_minimal_firth_models.csv,profile_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_minimal_firth_models.csv,profile_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_minimal_firth_models.csv,p_value_penalized_likelihood_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_minimal_firth_models.csv,precision_flag,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PROFILE_CI_REPORTED,0
+faers_seizure_minimal_firth_models.csv,interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,EXPLORATORY_REPORTING_ASSOCIATION_ONLY,0
+faers_seizure_reporting_associations.csv,analysis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TIME_ACCELERATED_APPROVAL | TIME_TRADITIONAL_ACCESS | TIME_COMMON_CALENDAR | TIME_FULL_AVAILABLE | FULL | US_ONLY | HCP_ONLY | PER_ONLY | EXP_ONLY,0
+faers_seizure_reporting_associations.csv,analysis_population,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ADJUDICATED_UNIQUE_REPORTS | RAW_REPORT_LEVEL_SENSITIVITY,0
+faers_seizure_reporting_associations.csv,outcome,character,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,seizure_status_coreport,0
+faers_seizure_reporting_associations.csv,donanemab_events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,14 | 4 | 3 | 10,0
+faers_seizure_reporting_associations.csv,donanemab_total,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,782 | 738 | 86 | 605 | 163,0
+faers_seizure_reporting_associations.csv,donanemab_percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1.79028132992327 | 1.8970189701897 | 4.65116279069768 | 0.495867768595041 | 6.13496932515337,0
+faers_seizure_reporting_associations.csv,donanemab_wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1.06937964903943 | 1.13332137601161 | 1.82339682383208 | 0.168780084155065 | 3.36619086874109,0
+faers_seizure_reporting_associations.csv,donanemab_wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2.98251382938284 | 3.15889745890125 | 11.356997813712 | 1.44764381045893 | 10.923697861084,0
+faers_seizure_reporting_associations.csv,lecanemab_events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,20 | 29 | 34 | 42 | 33 | 27 | 25 | 10 | 21 | 30 | 43,0
+faers_seizure_reporting_associations.csv,lecanemab_total,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,298 | 465 | 663 | 787 | 685 | 457 | 677 | 85 | 299 | 466 | 788,0
+faers_seizure_reporting_associations.csv,lecanemab_percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,6.71140939597315 | 6.23655913978495 | 5.12820512820513 | 5.33672172808132 | 4.81751824817518 | 5.90809628008753 | 3.69276218611521 | 11.7647058823529 | 7.02341137123746 | 6.43776824034335 | 5.45685279187817,0
+faers_seizure_reporting_associations.csv,lecanemab_wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,4.38627523269891 | 4.377067373335 | 3.69273287346157 | 3.97221534348934 | 3.45064661006416 | 4.09184012651129 | 2.51359930733033 | 6.51735757455317 | 4.63931366872794 | 4.5463672190099 | 4.07622342487741,0
+faers_seizure_reporting_associations.csv,lecanemab_wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,10.1383891364651 | 8.81320359294169 | 7.08066129248387 | 7.13512581079001 | 6.68832773974685 | 8.4594305357924 | 5.39447651900882 | 20.3186029524037 | 10.4978009783904 | 9.04150537548967 | 7.26966631351755,0
+faers_seizure_reporting_associations.csv,conditional_exact_odds_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,3.94051647942654 | 3.64479517586145 | 2.96310477188355 | 3.09056872353267 | 2.61575501181258 | 1.28665261598349 | 7.68513736164299 | 2.03374828940379 | 4.13728760995863 | 3.77057498942721 | 3.16411745850226,0
+faers_seizure_reporting_associations.csv,exact_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,1.86388695966027 | 1.84188117545376 | 1.53280196172359 | 1.63806179426053 | 1.34794575025511 | 0.431737571449667 | 2.32702474103247 | 0.724911494009512 | 1.97541183677162 | 1.91431896846916 | 1.6810631999121,0
+faers_seizure_reporting_associations.csv,exact_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,8.55825732295316 | 7.54942796386667 | 6.03278727666076 | 6.18133469105975 | 5.33943127724355 | 5.1941120767135 | 39.9998141353654 | 5.70973983622232 | 8.92806874859516 | 7.7834201130615 | 6.31671284014483,0
+faers_seizure_reporting_associations.csv,fisher_two_sided_p_value,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.000115239992497242 | 7.13462340023307e-05 | 0.000564455592157842 | 0.000182034225500192 | 0.00264427079274103 | 0.802917143826233 | 6.1993785770326e-05 | 0.142819591970548 | 5.57404403213544e-05 | 4.18481880184395e-05 | 0.000117560132573569,0
+faers_seizure_reporting_associations.csv,exact_method,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FISHER_CONDITIONAL_PRESPECIFIED,0
+faers_seizure_reporting_associations.csv,interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,REPORT_LEVEL_ASSOCIATION_ONLY,0
+faers_seizure_stratified_counts.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_seizure_stratified_counts.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_stratified_counts.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_stratified_counts.csv,stratum,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FULL | COUNTRY | REPORTER | SUBMISSION | ARIA_REPORTING_PATTERN,0
+faers_seizure_stratified_counts.csv,level,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ALL | US | NON_US | NON_HCP | HCP | UNKNOWN | PERIODIC | EXPEDITED | DIRECT | E_ONLY | UNSPECIFIED | H_ONLY | E_PLUS_H,0
+faers_seizure_stratified_counts.csv,analysis_population,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ADJUDICATED_UNIQUE_REPORTS | RAW_REPORT_LEVEL_SENSITIVITY,0
+faers_seizure_stratified_counts.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_seizure_time_alignment_counts.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_seizure_time_alignment_counts.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,14 | 20 | 29 | 34 | 42 | 21 | 30 | 43,0
+faers_seizure_time_alignment_counts.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,782 | 298 | 465 | 663 | 787 | 299 | 466 | 788,0
+faers_seizure_time_alignment_counts.csv,analysis_population,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ADJUDICATED_UNIQUE_REPORTS | RAW_REPORT_LEVEL_SENSITIVITY,0
+faers_seizure_time_alignment_counts.csv,design_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | TRADITIONAL_ACCESS | COMMON_CALENDAR | FULL_AVAILABLE,0
+faers_seizure_time_alignment_counts.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1.79028132992327 | 6.71140939597315 | 6.23655913978495 | 5.12820512820513 | 5.33672172808132 | 7.02341137123746 | 6.43776824034335 | 5.45685279187817,0
+faers_seizure_time_alignment_counts.csv,wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1.06937964903943 | 4.38627523269891 | 4.377067373335 | 3.69273287346157 | 3.97221534348934 | 4.63931366872794 | 4.5463672190099 | 4.07622342487741,0
+faers_seizure_time_alignment_counts.csv,wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2.98251382938284 | 10.1383891364651 | 8.81320359294169 | 7.08066129248387 | 7.13512581079001 | 10.4978009783904 | 9.04150537548967 | 7.26966631351755,0
+faers_stage1_coding_completeness_effects.csv,design_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | TRADITIONAL_ACCESS | COMMON_CALENDAR | FULL_AVAILABLE,0
+faers_stage1_coding_completeness_effects.csv,stage,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,STAGE1_CODING_COMPLETENESS,0
+faers_stage1_coding_completeness_effects.csv,term,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,LECANEMAB_VS_DONANEMAB,0
+faers_stage1_coding_completeness_effects.csv,estimate,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.106874724832993 | 0.356513284342036 | 0.773186466902139 | -0.101418495796632,0
+faers_stage1_coding_completeness_effects.csv,std_error,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.249804417189904 | 0.226215926337508 | 0.274094183864979 | 0.220762627173135,0
+faers_stage1_coding_completeness_effects.csv,odds_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,1.11279484018748 | 1.42834050495645 | 2.16665925379477 | 0.903554819856966,0
+faers_stage1_coding_completeness_effects.csv,conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.68198887549732 | 0.916796334404562 | 1.26612602746333 | 0.586188865617405,0
+faers_stage1_coding_completeness_effects.csv,conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,1.81573688492336 | 2.22531059684512 | 3.70769751211869 | 1.3927444896567,0
+faers_status_epilepticus_descriptive.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_status_epilepticus_descriptive.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | UNSPECIFIED | H_ONLY | E_PLUS_H,0
+faers_status_epilepticus_descriptive.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 5 | 6,0
+faers_status_epilepticus_descriptive.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,265 | 150 | 184 | 183 | 248 | 217 | 233 | 89,0
+faers_status_epilepticus_descriptive.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 2.01612903225806 | 2.57510729613734,0
+faers_status_epilepticus_exact_descriptive.csv,analysis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | TRADITIONAL_ACCESS | COMMON_CALENDAR | FULL_AVAILABLE | US_ONLY | HCP_ONLY | PER_ONLY | EXP_ONLY,0
+faers_status_epilepticus_exact_descriptive.csv,analysis_population,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ADJUDICATED_UNIQUE_REPORTS,0
+faers_status_epilepticus_exact_descriptive.csv,outcome,character,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,status_epilepticus_coreport,0
+faers_status_epilepticus_exact_descriptive.csv,donanemab_events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+faers_status_epilepticus_exact_descriptive.csv,donanemab_total,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,782 | 738 | 86 | 605 | 163,0
+faers_status_epilepticus_exact_descriptive.csv,donanemab_percent,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,0
+faers_status_epilepticus_exact_descriptive.csv,donanemab_wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 3.46944695195361e-16,0
+faers_status_epilepticus_exact_descriptive.csv,donanemab_wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.48883381979604 | 0.517827465022094 | 4.27581972857422 | 0.630945669852198 | 2.30246058015027,0
+faers_status_epilepticus_exact_descriptive.csv,lecanemab_events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,3 | 6 | 10 | 11 | 9 | 7 | 4,0
+faers_status_epilepticus_exact_descriptive.csv,lecanemab_total,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,298 | 465 | 663 | 787 | 685 | 457 | 677 | 85,0
+faers_status_epilepticus_exact_descriptive.csv,lecanemab_percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1.00671140939597 | 1.29032258064516 | 1.50829562594268 | 1.39771283354511 | 1.31386861313869 | 1.53172866520788 | 0.590841949778434 | 4.70588235294118,0
+faers_status_epilepticus_exact_descriptive.csv,lecanemab_wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0.342952040817825 | 0.592671939405069 | 0.821302826575136 | 0.782223124386677 | 0.692743066347244 | 0.743907021487544 | 0.229999701716186 | 1.84502608330707,0
+faers_status_epilepticus_exact_descriptive.csv,lecanemab_wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2.9175208111042 | 2.78618002060314 | 2.75397859981632 | 2.48536717863423 | 2.47800958522617 | 3.12758901672718 | 1.50923909863611 | 11.4837271563188,0
+faers_status_epilepticus_exact_descriptive.csv,conditional_exact_odds_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,Inf,0
+faers_status_epilepticus_exact_descriptive.csv,exact_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,1.08812296584134 | 1.993803055955 | 2.66991819016599 | 2.51695850592653 | 2.1435052018713 | 0.270184646169921 | 0.590872470387351 | 1.29081317579292,0
+faers_status_epilepticus_exact_descriptive.csv,exact_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,Inf,0
+faers_status_epilepticus_exact_descriptive.csv,fisher_two_sided_p_value,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.0208545327306085 | 0.00263442418689042 | 0.000398467115158303 | 0.000943233410030846 | 0.0013503950099212 | 0.603680033327327 | 0.126781641400587 | 0.0131625590029665,0
+faers_status_epilepticus_exact_descriptive.csv,exact_method,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FISHER_CONDITIONAL_PRESPECIFIED,0
+faers_status_epilepticus_exact_descriptive.csv,interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,REPORT_LEVEL_ASSOCIATION_ONLY,0
+faers_status_epilepticus_minimal_firth.csv,analysis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FULL_AVAILABLE,0
+faers_status_epilepticus_minimal_firth.csv,analysis_population,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ADJUDICATED_UNIQUE_REPORTS,0
+faers_status_epilepticus_minimal_firth.csv,outcome,character,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,status_epilepticus_coreport,0
+faers_status_epilepticus_minimal_firth.csv,model,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PRODUCT_ONLY_FIRTH,0
+faers_status_epilepticus_minimal_firth.csv,fit_status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,OK,0
+faers_status_epilepticus_minimal_firth.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,11,0
+faers_status_epilepticus_minimal_firth.csv,slopes,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1,0
+faers_status_epilepticus_minimal_firth.csv,profile_penalized_report_odds_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,23.1777205408886,0
+faers_status_epilepticus_minimal_firth.csv,profile_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,3.01629618435735,0
+faers_status_epilepticus_minimal_firth.csv,profile_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,2976.75401445889,0
+faers_status_epilepticus_minimal_firth.csv,p_value_penalized_likelihood_ratio,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.000410060210733199,0
+faers_status_epilepticus_minimal_firth.csv,precision_flag,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,EXTREME_IMPRECISION,0
+faers_status_epilepticus_minimal_firth.csv,interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,COMPLETE_SEPARATION; EXTREME_IMPRECISION; SUPPORTING REPORT-LEVEL ANALYSIS ONLY,0
+faers_status_epilepticus_outcomes.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_status_epilepticus_outcomes.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 11,0
+faers_status_epilepticus_outcomes.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,782 | 787,0
+faers_status_epilepticus_outcomes.csv,regulatory_serious,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 11,0
+faers_status_epilepticus_outcomes.csv,hard_outcome,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0 | 10,0
+faers_status_epilepticus_outcomes.csv,hospitalization,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 8,0
+faers_status_epilepticus_outcomes.csv,life_threatening,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 4,0
+faers_status_epilepticus_outcomes.csv,death,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0 | 3,0
+faers_time_alignment_design_counts.csv,design_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | TRADITIONAL_ACCESS | COMMON_CALENDAR | FULL_AVAILABLE,0
+faers_time_alignment_design_counts.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+faers_time_alignment_design_counts.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | UNSPECIFIED | H_ONLY | E_PLUS_H,0
+faers_time_alignment_design_counts.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_time_alignment_design_counts.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,782 | 299 | 466 | 663 | 788,0
+faers_time_alignment_design_counts.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_time_alignment_omnibus_tests.csv,test,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_time_alignment_omnibus_tests.csv,status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,OK,0
+faers_time_alignment_omnibus_tests.csv,loglik_reduced,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,-1385.56647507623 | -929.425210895994 | -1600.1294702691 | -1091.04921313252 | -1827.26270100989 | -1307.20594666631 | -1993.04655249834 | -1412.34202357864,4
+faers_time_alignment_omnibus_tests.csv,loglik_full,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,-1383.76980589651 | -927.693101128208 | -1595.24852165082 | -1087.46890084716 | -1821.72487707992 | -1305.71364520986 | -1991.62155587539 | -1411.05118846466,4
+faers_time_alignment_omnibus_tests.csv,df,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,3 | 1 | 2,0
+faers_time_alignment_omnibus_tests.csv,likelihood_ratio_chisq,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,3.59333835945426 | 0.183781093576044 | 3.46421953557183 | 9.7618972365558 | 2.53460626214235 | 7.16062457071666 | 11.0756478599546 | 8.21217177316134 | 2.98460291290303 | 2.8499932459049 | 0.210782123201398 | 2.58167022797625,0
+faers_time_alignment_omnibus_tests.csv,p_value,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,0.308856687797986 | 0.668143764717888 | 0.176910775312551 | 0.0207023998572293 | 0.111374665725663 | 0.0278669944419361 | 0.0113237734093975 | 0.00416103189277478 | 0.224854566595604 | 0.415336123196012 | 0.64615507339463 | 0.275040996570595,0
+faers_time_alignment_omnibus_tests.csv,design_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | TRADITIONAL_ACCESS | COMMON_CALENDAR | FULL_AVAILABLE,0
+faers_time_alignment_omnibus_tests.csv,stage,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FOUR_CATEGORY | STAGE1_CODING_COMPLETENESS | STAGE2_TYPED_COMPOSITION,0
+faers_two_stage_bootstrap_diagnostics.csv,design_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | TRADITIONAL_ACCESS | COMMON_CALENDAR | FULL_AVAILABLE,0
+faers_two_stage_bootstrap_diagnostics.csv,requested_replicates,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1000,0
+faers_two_stage_bootstrap_diagnostics.csv,successful_replicates,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1000,0
+faers_two_stage_bootstrap_diagnostics.csv,success_percent,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,100,0
+faers_two_stage_bootstrap_diagnostics.csv,decision,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PASS,0
+faers_two_stage_model_diagnostics.csv,model,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_model_diagnostics.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1081 | 883 | 1248 | 1034 | 1445 | 1233 | 1570 | 1330,0
+faers_two_stage_model_diagnostics.csv,minimum_category_n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,198 | 264 | 214 | 314 | 212 | 377 | 240 | 401,4
+faers_two_stage_model_diagnostics.csv,effective_df_per_logit,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,16,4
+faers_two_stage_model_diagnostics.csv,minimum_category_per_df,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,12.375 | 16.5 | 13.375 | 19.625 | 13.25 | 23.5625 | 15 | 25.0625,4
+faers_two_stage_model_diagnostics.csv,design_columns,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,16,0
+faers_two_stage_model_diagnostics.csv,design_rank,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,16,0
+faers_two_stage_model_diagnostics.csv,condition_number,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,9.60919978047998 | 9.08093519052278 | 9.29756112209603 | 8.90612512101158 | 9.49026060865235 | 8.82243955905309 | 8.81616995986109 | 8.97932186282155,0
+faers_two_stage_model_diagnostics.csv,convergence_code,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,0,4
+faers_two_stage_model_diagnostics.csv,max_abs_beta,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,2.31836091627892 | 1.78657365969957 | 1.33898015191266 | 2.44498664000936 | 1.98647188184855 | 1.30487617940068 | 2.51985216053754 | 2.39961156588698 | 1.22364491328856 | 2.44472564805401 | 2.52857909834982 | 1.42241683222048,0
+faers_two_stage_model_diagnostics.csv,max_standard_error,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1.12289910837538 | 1.08054012863632 | 0.66369516667638 | 1.11449176738542 | 1.07041898198119 | 0.636971334785594 | 1.0949225269729 | 1.06741859836972 | 0.635637180517404 | 1.08538666655243 | 1.05733568967133 | 0.620688951641559,0
+faers_two_stage_model_diagnostics.csv,stable,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TRUE,0
+faers_two_stage_model_diagnostics.csv,design_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | TRADITIONAL_ACCESS | COMMON_CALENDAR | FULL_AVAILABLE,0
+faers_two_stage_model_diagnostics.csv,stage,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,FOUR_CATEGORY | STAGE1_CODING_COMPLETENESS | STAGE2_TYPED_COMPOSITION,0
+faers_two_stage_model_diagnostics.csv,minimum_outcome_n,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,198 | 214 | 212 | 240,8
+faers_two_stage_model_diagnostics.csv,effective_df,integer,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,16,8
+faers_two_stage_model_diagnostics.csv,minimum_outcome_per_df,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,12.375 | 13.375 | 13.25 | 15,8
+faers_two_stage_model_diagnostics.csv,converged,logical,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TRUE,8
+faers_two_stage_standardized_probabilities.csv,design_id,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,ACCELERATED_APPROVAL | COMMON_CALENDAR | FULL_AVAILABLE | TRADITIONAL_ACCESS,0
+faers_two_stage_standardized_probabilities.csv,endpoint,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,E_ONLY_AMONG_TYPED | E_PLUS_H_AMONG_TYPED | H_ONLY_AMONG_TYPED | TYPED_VS_UNSPECIFIED,0
+faers_two_stage_standardized_probabilities.csv,DONANEMAB,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,LECANEMAB,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,probability_difference_lecanemab_minus_donanemab,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,donanemab_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,donanemab_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,lecanemab_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,lecanemab_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,difference_conf_low,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,difference_conf_high,numeric,OUTCOME_OR_RESULT,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+faers_two_stage_standardized_probabilities.csv,successful_replicates,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1000,0
+figure_manifest.csv,figure,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+figure_manifest.csv,role,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,MAIN | SUPPLEMENT,0
+figure_manifest.csv,interpretation,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,See dataset,0
+jader_aria_reporting_patterns_by_source_wilson.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+jader_aria_reporting_patterns_by_source_wilson.csv,report_source_context,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,STUDY_RELATED | SPONTANEOUS,0
+jader_aria_reporting_patterns_by_source_wilson.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | H_ONLY | E_PLUS_H | UNSPECIFIED,0
+jader_aria_reporting_patterns_by_source_wilson.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,19 | 4 | 12 | 9 | 2 | 3 | 1 | 14 | 21,0
+jader_aria_reporting_patterns_by_source_wilson.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,33 | 18 | 39 | 2,0
+jader_aria_reporting_patterns_by_source_wilson.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,57.5757575757576 | 12.1212121212121 | 66.6666666666667 | 27.2727272727273 | 11.1111111111111 | 16.6666666666667 | 5.55555555555556 | 3.03030303030303 | 35.8974358974359 | 53.8461538461539 | 7.69230769230769 | 2.56410256410256 | 50,0
+jader_aria_reporting_patterns_by_source_wilson.csv,wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,40.8072633373124 | 4.81616130941356 | 43.7494672959451 | 15.0674408854206 | 3.10195226456124 | 5.83657680586145 | 0.987519097830307 | 0.536941053687184 | 22.7420854589929 | 38.5694482705158 | 2.65073953037797 | 0.45407031009901 | 9.45312057342307,0
+jader_aria_reporting_patterns_by_source_wilson.csv,wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,72.7644033665898 | 27.3255051710752 | 83.7212252491663 | 44.2175590028726 | 32.7997651301788 | 39.2220381039157 | 25.7573007818726 | 15.3187253821189 | 51.5818514404515 | 68.4331143932722 | 20.321071167955 | 13.1809901698501 | 90.5468794265769,0
+jader_aria_reporting_patterns_overall_wilson.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+jader_aria_reporting_patterns_overall_wilson.csv,aria_phenotype4,character,OUTCOME_OR_RESULT,ARIA report coding pattern,E_ONLY | H_ONLY | E_PLUS_H | UNSPECIFIED,0
+jader_aria_reporting_patterns_overall_wilson.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,31 | 6 | 12 | 2 | 14 | 22 | 3,0
+jader_aria_reporting_patterns_overall_wilson.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,51 | 41,0
+jader_aria_reporting_patterns_overall_wilson.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,60.7843137254902 | 11.7647058823529 | 23.5294117647059 | 3.92156862745098 | 34.1463414634146 | 53.6585365853659 | 7.31707317073171 | 4.87804878048781,0
+jader_aria_reporting_patterns_overall_wilson.csv,wilson_low,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,47.0851589839484 | 5.50507367791817 | 14.0049488344629 | 1.08210833528671 | 21.5588082573849 | 38.7464712676695 | 2.51978306339099 | 1.3480945365169,0
+jader_aria_reporting_patterns_overall_wilson.csv,wilson_high,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,72.9726590182402 | 23.3808443143225 | 36.7622251601653 | 13.2163056553623 | 49.4501634801703 | 67.943766023664 | 19.427448537719 | 16.1389788703708,0
+jader_collapsed_reporting_patterns.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+jader_collapsed_reporting_patterns.csv,report_source_context,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,STUDY_RELATED | SPONTANEOUS,0
+jader_collapsed_reporting_patterns.csv,collapsed,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,SINGLE_TYPED | MIXED_E_PLUS_H | UNSPECIFIED,0
+jader_collapsed_reporting_patterns.csv,n,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,23 | 14 | 9 | 3 | 1 | 24,0
+jader_contextualization_gate.csv,analysis,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,JADER,0
+jader_contextualization_gate.csv,role,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,EXTERNAL_CONTEXTUALIZATION,0
+jader_contextualization_gate.csv,cross_database_pooling,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PROHIBITED,0
+jader_contextualization_gate.csv,cross_database_standardization,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PROHIBITED,0
+jader_contextualization_gate.csv,validation_claim,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PROHIBITED,0
+jader_contextualization_gate.csv,reason,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,Small ARIA counts and strong study-related/spontaneous source imbalance,0
+jader_seizure_contextualization.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+jader_seizure_contextualization.csv,report_source_context,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,STUDY_RELATED | SPONTANEOUS,0
+jader_seizure_contextualization.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 0 | 3,0
+jader_seizure_contextualization.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,33 | 18 | 39 | 2,0
+jader_seizure_contextualization.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,3.03030303030303 | 0 | 7.69230769230769,0
+jader_seizure_contextualization_v1_4.csv,target_group,character,COVARIATE_OR_PROVENANCE,Target product report group,DONANEMAB | LECANEMAB,0
+jader_seizure_contextualization_v1_4.csv,report_source_context,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,STUDY_RELATED | SPONTANEOUS,0
+jader_seizure_contextualization_v1_4.csv,events,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,1 | 0 | 3,0
+jader_seizure_contextualization_v1_4.csv,denominator,integer,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,33 | 18 | 39 | 2,0
+jader_seizure_contextualization_v1_4.csv,percent,numeric,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,3.03030303030303 | 0 | 7.69230769230769,0
+manual_review_gates.csv,gate,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,TWO_NEUROLOGIST_PT_REVIEW | LICENSED_MEDDRA_MAPPING | ANTICOAGULANT_CASE_ADJUDICATION | SEIZURE_DUPLICATE_ADJUDICATION,0
+manual_review_gates.csv,status,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,PASS,0
+manual_review_gates.csv,evidence,character,COVARIATE_OR_PROVENANCE,Frozen or derived v1.4 field; see SAP and source register,"358 decision rows dual reviewed; canonical agreement complete | 358 decision rows mapped to MedDRA 29.0 | 14 cases frozen: definite 5, provisional 7, excluded 2 | 57 cases reviewed; one duplicate excluded from the finalized unique-report analysis",0

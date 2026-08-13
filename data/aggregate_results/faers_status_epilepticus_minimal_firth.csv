@@ -1,0 +1,2 @@
+﻿analysis,analysis_population,outcome,model,fit_status,events,slopes,profile_penalized_report_odds_ratio,profile_conf_low,profile_conf_high,p_value_penalized_likelihood_ratio,precision_flag,interpretation
+FULL_AVAILABLE,ADJUDICATED_UNIQUE_REPORTS,status_epilepticus_coreport,PRODUCT_ONLY_FIRTH,OK,11,1,23.1777205408886,3.01629618435735,2976.75401445889,0.000410060210733199,EXTREME_IMPRECISION,COMPLETE_SEPARATION; EXTREME_IMPRECISION; SUPPORTING REPORT-LEVEL ANALYSIS ONLY

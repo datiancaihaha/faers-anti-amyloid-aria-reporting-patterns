@@ -1,0 +1,15 @@
+﻿Exposure definition,Endpoint,"No-antithrombotic control, events/N","Exposed, events/N (%)","Exposed Wilson 95% CI, %",Conditional exact OR (95% CI),Fisher two-sided P,Interpretation
+Definite exposure (n=5),Regulatory serious,604/1459,4/5 (80.0%),37.6–96.4,5.66 (0.56–278.77),.167,Exploratory; definite exposure definition
+Definite exposure (n=5),Hard clinical outcome,264/1459,3/5 (60.0%),23.1–88.2,6.78 (0.77–81.33),.045,Exploratory; definite exposure definition
+Definite exposure (n=5),Hospitalization,242/1459,3/5 (60.0%),23.1–88.2,7.53 (0.86–90.69),.036,Exploratory; definite exposure definition
+Definite exposure (n=5),Life-threatening,21/1459,0/5 (0.0%),0.0–43.4,0.00 (0.00–78.75),1.000,Exploratory; definite exposure definition
+Definite exposure (n=5),Death,24/1459,0/5 (0.0%),0.0–43.4,0.00 (0.00–68.33),1.000,Exploratory; definite exposure definition
+Definite exposure (n=5),H-involving ARIA pattern,747/1459,4/5 (80.0%),37.6–96.4,3.81 (0.38–187.85),.375,Exploratory; definite exposure definition
+Definite exposure (n=5),Additional hemorrhagic/cerebrovascular PT co-report,66/1459,0/5 (0.0%),0.0–43.4,0.00 (0.00–23.44),1.000,Exploratory; definite exposure definition
+Definite + provisional sensitivity (n=12),Regulatory serious,604/1459,11/12 (91.7%),64.6–98.5,15.55 (2.25–668.90),<.001,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Hard clinical outcome,264/1459,7/12 (58.3%),32.0–80.7,6.33 (1.71–25.48),.002,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Hospitalization,242/1459,7/12 (58.3%),32.0–80.7,7.03 (1.90–28.34),.001,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Life-threatening,21/1459,0/12 (0.0%),0.0–24.2,0.00 (0.00–26.51),1.000,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Death,24/1459,0/12 (0.0%),0.0–24.2,0.00 (0.00–22.94),1.000,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),H-involving ARIA pattern,747/1459,10/12 (83.3%),55.2–95.3,4.76 (1.01–44.84),.039,Classification sensitivity; provisional exposures included
+Definite + provisional sensitivity (n=12),Additional hemorrhagic/cerebrovascular PT co-report,66/1459,0/12 (0.0%),0.0–24.2,0.00 (0.00–7.78),1.000,Classification sensitivity; provisional exposures included
